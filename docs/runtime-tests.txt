@@ -1,0 +1,14 @@
+Unicorn 2.1.4; Capstone 5.0.7
+test_bouncing_ball_pixels_speed_color_collision_and_swap (__main__.IndependentTests.test_bouncing_ball_pixels_speed_color_collision_and_swap) ... ok
+test_capstone_decodes_every_original_instruction (__main__.IndependentTests.test_capstone_decodes_every_original_instruction) ... ok
+test_li_la_and_multiply_divide_execution (__main__.IndependentTests.test_li_la_and_multiply_divide_execution) ... ok
+test_pc_relative_bit_boundaries_execute_to_expected_address (__main__.IndependentTests.test_pc_relative_bit_boundaries_execute_to_expected_address) ... ok
+test_reaction_timer_success_and_early_failure (__main__.IndependentTests.test_reaction_timer_success_and_early_failure) ... ok
+test_real_opcodes_have_expected_capstone_mnemonics (__main__.IndependentTests.test_real_opcodes_have_expected_capstone_mnemonics) ... ok
+test_shell_help_led_hex_switch_timer_and_errors (__main__.IndependentTests.test_shell_help_led_hex_switch_timer_and_errors) ... ok
+test_stopwatch_interrupts_rollover_pause_and_reset (__main__.IndependentTests.test_stopwatch_interrupts_rollover_pause_and_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.273s
+
+OK

@@ -1,0 +1,22 @@
+test_refuses_to_overwrite_source (test_assembler.CliTests.test_refuses_to_overwrite_source) ... ok
+test_write_check_and_failure_without_output (test_assembler.CliTests.test_write_check_and_failure_without_output) ... ok
+test_all_56_real_instructions (test_assembler.EncodingTests.test_all_56_real_instructions) ... ok
+test_all_pseudo_expansions (test_assembler.EncodingTests.test_all_pseudo_expansions) ... ok
+test_branch_and_jump_endpoints (test_assembler.EncodingTests.test_branch_and_jump_endpoints) ... ok
+test_document_encoding_examples (test_assembler.EncodingTests.test_document_encoding_examples) ... ok
+test_la_uses_auipc_address (test_assembler.EncodingTests.test_la_uses_auipc_address) ... ok
+test_li_boundaries_and_sign_extension (test_assembler.EncodingTests.test_li_boundaries_and_sign_extension) ... ok
+test_register_aliases_and_memory_variants (test_assembler.EncodingTests.test_register_aliases_and_memory_variants) ... ok
+test_error_includes_filename_and_line (test_assembler.ErrorTests.test_error_includes_filename_and_line) ... ok
+test_invalid_sources (test_assembler.ErrorTests.test_invalid_sources) ... ok
+test_nonconverging_layout_is_rejected (test_assembler.ErrorTests.test_nonconverging_layout_is_rejected) ... ok
+test_all_original_examples (test_assembler.LayoutTests.test_all_original_examples) ... ok
+test_expressions_and_forward_constants (test_assembler.LayoutTests.test_expressions_and_forward_constants) ... ok
+test_forward_address_in_li_and_word (test_assembler.LayoutTests.test_forward_address_in_li_and_word) ... ok
+test_little_endian_data_and_escapes (test_assembler.LayoutTests.test_little_endian_data_and_escapes) ... ok
+test_sections_symbols_padding_and_no_bss_bytes (test_assembler.LayoutTests.test_sections_symbols_padding_and_no_bss_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.073s
+
+OK
